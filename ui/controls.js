@@ -2886,22 +2886,6 @@ shaka.ui.Controls = class extends shaka.util.FakeEventTarget {
   }
 
   /**
-   * @return {boolean}
-   * @private
-   */
-  shouldShowUIAlways_() {
-    goog.asserts.assert(this.config_, 'Config must not be null!');
-    if (this.config_.showUIAlways) {
-      return true;
-    }
-    goog.asserts.assert(this.player_, 'Player must not be null!');
-    if (this.config_.showUIAlwaysOnAudioOnly && this.player_.isAudioOnly()) {
-      return true;
-    }
-    return false;
-  }
-
-  /**
    * Create a localization instance already pre-loaded with all the locales that
    * we support.
    *
